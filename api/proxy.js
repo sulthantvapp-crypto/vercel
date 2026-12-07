@@ -42,7 +42,7 @@ export default async function handler(req, res) {
         let rawLink = match[1].replace(/&amp;/g, '&');
         let parts = rawLink.split('etv');
         if (parts.length > 1) {
-          let streamUrl = "https://cdn1.einthusan.io/etv" + parts[1];
+          let streamUrl = "https://cdn1.einthusan.io/d/etv" + parts[1];
           return res.redirect(302, streamUrl);
         }
       }
